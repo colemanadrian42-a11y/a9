@@ -40,3 +40,4 @@ function lb(){var on=[].slice.call(document.querySelectorAll('#lb-s button.on'))
  $('lb-x').textContent=on.indexOf('hand')>-1||on.indexOf('flat')>-1?'This is a delicate piece: wash it with similar items and use a mild detergent.':on.indexOf('notum')>-1?'Hang it to dry straight away to reduce creases.':'When unsure, choose the cooler and gentler option.';}
 if($('lb-l')){[].slice.call(document.querySelectorAll('#lb-s button')).forEach(function(b,k){if(k===0||k===3||k===7)b.classList.add('on');b.addEventListener('click',function(){b.classList.toggle('on');lb();});});lb();}
 })();
+(function(){var b=[].slice.call(document.querySelectorAll('.cv-sn-t button')),p=[].slice.call(document.querySelectorAll('.cv-sn-p'));b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.toggle('on',y===x);});p.forEach(function(q){q.classList.toggle('on',q.dataset.s===x.dataset.s);});});});})();
